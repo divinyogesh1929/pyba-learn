@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PyBA Learn — Python for Business Analysts</title>
+  <meta name="description" content="Interactive Python learning platform for Business Analysts. No installation required." />
+
+  <!-- ── Google Fonts ── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- ── CodeMirror (syntax-highlighted editor) ── -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/dracula.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+
+  <!-- ── App stylesheet ── -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div id="app">
+
+    <!-- ════════════════════════════════════
+         SIDEBAR
+    ════════════════════════════════════ -->
+    <aside id="sidebar">
+
+      <!-- Logo -->
+      <div id="logo">
+        <span class="logo-icon">🐍</span>
+        <div>
+          <div>PyBA Learn</div>
+          <div class="logo-sub">Python for Analysts</div>
+        </div>
+      </div>
+
+      <!-- Overall progress bar -->
+      <div class="sidebar-progress">
+        <div class="sidebar-progress-track">
+          <div id="sidebar-progress-bar"></div>
+        </div>
+        <div id="sidebar-progress-label">0 exercises complete</div>
+      </div>
+
+      <!-- Day navigation (built by app.js) -->
+      <div id="sidebar-day-list"></div>
+
+      <!-- Footer -->
+      <div class="sidebar-footer">
+        <button id="dark-mode-btn">☾ Dark</button>
+        <span class="py-status-dot loading" style="margin-left:auto"></span>
+        <span class="py-status-label" style="font-size:10px;color:#64748B">Loading…</span>
+      </div>
+
+    </aside>
+
+    <!-- ════════════════════════════════════
+         MAIN CONTENT (dashboard / lesson / exercise views rendered here)
+    ════════════════════════════════════ -->
+    <main id="main-content">
+      <!-- Splash shown while JS initialises -->
+      <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:16px;color:#64748B;">
+        <div style="font-size:48px;">🐍</div>
+        <div style="font-size:20px;font-weight:600;color:#1B1E2E;">PyBA Learn</div>
+        <div style="font-size:14px;">Loading your learning environment…</div>
+        <div class="spinner" style="width:24px;height:24px;border-width:3px;"></div>
+      </div>
+    </main>
+
+  </div><!-- /#app -->
+
+  <!-- ════════════════════════════════════
+       DATA + LESSONS (loaded before app.js)
+  ════════════════════════════════════ -->
+  <script src="data/sales_data.js"></script>
+  <script src="lessons/day1.js"></script>
+  <script src="lessons/day2.js"></script>
+  <script src="lessons/day3.js"></script>
+  <script src="lessons/day4.js"></script>
+  <script src="lessons/day5.js"></script>
+  <script src="lessons/day6.js"></script>
+  <script src="lessons/day7.js"></script>
+  <script src="lessons/day8.js"></script>
+  <script src="lessons/day9.js"></script>
+  <script src="lessons/day10.js"></script>
+  <script src="lessons/day11.js"></script>
+  <script src="lessons/day12.js"></script>
+
+  <!-- ── Pyodide (Python in the browser) — async, non-blocking ── -->
+  <script src="https://cdn.jsdelivr.net/pyodide/v0.25.0/full/pyodide.js"></script>
+
+  <!-- ── Main application ── -->
+  <script src="app.js"></script>
+
+</body>
+</html>
